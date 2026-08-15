@@ -58,3 +58,4 @@ task test, "Runs the test suite":
   exec(nimc & " c -f -r -d:nimcryptoLowercase tests/testapi")
   exec(nimc & " c -f -r -d:nimcrypto0xPrefix tests/testapi")
   exec(nimc & " c -f -r -d:nimcrypto0xPrefix -d:nimcryptoLowercase tests/testapi")
+
